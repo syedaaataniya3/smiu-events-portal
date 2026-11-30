@@ -19,3 +19,12 @@
 .page-head p{margin:0;opacity:.85}
 .society-card:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(18,53,91,.2)}
 
+/* ===== Contact & Event Details pages ===== */
+.section-title{font-weight:700;margin-bottom:1.5rem;padding-left:.8rem;border-left:5px solid var(--smiu-accent)}
+.team-card:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(18,53,91,.2)}
+.team-photo{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--smiu-accent)}
+.map-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;height:220px;background:#dbe7f0;border-radius:var(--radius);color:var(--smiu-primary)}
+.map-placeholder i{font-size:2.5rem}
+.badge-cat{background:var(--smiu-accent);color:#241a00}
+.detail-banner img{max-height:380px;object-fit:cover}
+.info-card{position:sticky;top:80px}
