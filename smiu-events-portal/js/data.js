@@ -1,0 +1,122 @@
+const EVENTS = [
+ {
+  "id": 1,
+  "title": "Annual Tech Fest",
+  "cat": "Technology",
+  "date": "15 Dec 2026",
+  "time": "10:00 AM",
+  "venue": "Main Auditorium",
+  "organizer": "Computer Science Society",
+  "fee": "Free",
+  "short": "Project showcases, coding contests and talks from industry guests.",
+  "img": "event-1.svg"
+ },
+ {
+  "id": 2,
+  "title": "Hackathon 24",
+  "cat": "Technology",
+  "date": "20 Dec 2026",
+  "time": "9:00 AM",
+  "venue": "Computer Lab Block B",
+  "organizer": "Software Engineering Society",
+  "fee": "PKR 500",
+  "short": "A 24-hour team challenge to build a working app for campus life.",
+  "img": "event-2.svg"
+ },
+ {
+  "id": 3,
+  "title": "Inter-Department Cricket Cup",
+  "cat": "Sports",
+  "date": "05 Jan 2027",
+  "time": "2:00 PM",
+  "venue": "University Ground",
+  "organizer": "Sports Committee",
+  "fee": "PKR 300",
+  "short": "Departments compete in a knockout T20 tournament.",
+  "img": "event-3.svg"
+ },
+ {
+  "id": 4,
+  "title": "Spring Cultural Night",
+  "cat": "Cultural",
+  "date": "18 Jan 2027",
+  "time": "6:00 PM",
+  "venue": "Open Air Theatre",
+  "organizer": "Cultural Society",
+  "fee": "PKR 200",
+  "short": "Music, dance and food stalls celebrating Sindhi and Pakistani culture.",
+  "img": "event-4.svg"
+ },
+ {
+  "id": 5,
+  "title": "Career Fair 2027",
+  "cat": "Career",
+  "date": "02 Feb 2027",
+  "time": "10:00 AM",
+  "venue": "Seminar Hall",
+  "organizer": "Career Services Office",
+  "fee": "Free",
+  "short": "Meet employers, drop your CV and join interview-skills sessions.",
+  "img": "event-5.svg"
+ },
+ {
+  "id": 6,
+  "title": "Poetry and Mushaira Evening",
+  "cat": "Literary",
+  "date": "12 Feb 2027",
+  "time": "5:00 PM",
+  "venue": "Library Hall",
+  "organizer": "Literary Society",
+  "fee": "Free",
+  "short": "An evening of Urdu and Sindhi poetry by students and guest poets.",
+  "img": "event-6.svg"
+ },
+ {
+  "id": 7,
+  "title": "Robotics Workshop",
+  "cat": "Workshop",
+  "date": "24 Feb 2027",
+  "time": "11:00 AM",
+  "venue": "Electronics Lab",
+  "organizer": "Robotics Club",
+  "fee": "PKR 700",
+  "short": "Build and program a line-following robot in one day.",
+  "img": "event-7.svg"
+ },
+ {
+  "id": 8,
+  "title": "Blood Donation Drive",
+  "cat": "Community",
+  "date": "08 Mar 2027",
+  "time": "9:00 AM",
+  "venue": "Student Center",
+  "organizer": "Social Welfare Society",
+  "fee": "Free",
+  "short": "Donate blood with a partner hospital and help save lives.",
+  "img": "event-8.svg"
+ },
+ {
+  "id": 9,
+  "title": "Debate Championship",
+  "cat": "Literary",
+  "date": "15 Mar 2027",
+  "time": "1:00 PM",
+  "venue": "Room 204, Admin Block",
+  "organizer": "Debating Society",
+  "fee": "PKR 150",
+  "short": "English and Urdu debates on current social topics.",
+  "img": "event-9.svg"
+ },
+ {
+  "id": 10,
+  "title": "Startup Pitch Day",
+  "cat": "Career",
+  "date": "25 Mar 2027",
+  "time": "3:00 PM",
+  "venue": "Innovation Lab",
+  "organizer": "Entrepreneurship Society",
+  "fee": "Free",
+  "short": "Student teams pitch business ideas to a panel of mentors.",
+  "img": "event-10.svg"
+ }
+];

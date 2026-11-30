@@ -1,0 +1,21 @@
+/* ===== Home page ===== */
+.hero{background:linear-gradient(rgba(10,30,52,.7),rgba(10,30,52,.7)),url('../images/hero.svg') center/cover;color:#fff;padding:7rem 0}
+.hero-content{max-width:620px}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:700}
+.event-card:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(18,53,91,.2)}
+.slide-img{max-height:420px;object-fit:cover}
+.carousel-caption{background:rgba(10,30,52,.65);border-radius:var(--radius);padding:1rem}
+.feature-box{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.5rem;transition:var(--ease)}
+.feature-box:hover{transform:translateY(-4px)}
+.feature-icon{font-size:2.2rem;color:var(--smiu-accent)}
+.stats-band{background:var(--smiu-primary);color:#fff}
+.stat{display:flex;flex-direction:column;align-items:center}
+.stat i{font-size:2rem;color:var(--smiu-accent)}
+.stat-num{font-family:'Sora',sans-serif;font-size:2.4rem;font-weight:700}
+@media (max-width:575.98px){.hero{padding:4rem 0}.slide-img{max-height:260px}.carousel-caption{position:static;background:var(--smiu-primary)}}
+
+/* ===== Societies page ===== */
+.page-head{background:var(--smiu-primary);color:#fff;padding:3rem 0}
+.page-head p{margin:0;opacity:.85}
+.society-card:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(18,53,91,.2)}
+

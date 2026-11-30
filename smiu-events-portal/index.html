@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | SMIU Events Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header><nav class="navbar navbar-expand-lg navbar-dark site-nav fixed-top"><div class="container"><a class="navbar-brand" href="index.html"><i class="bi bi-calendar-event-fill"></i> SMIU Events Portal</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li><li class="nav-item"><a class="nav-link" href="events.html">Events</a></li><li class="nav-item"><a class="nav-link" href="societies.html">Societies</a></li><li class="nav-item"><a class="nav-link" href="register.html">Register</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div></div></nav></header>
+<main>
+<section class="hero" id="hero"><div class="container"><div class="hero-content">
+<h1>Find what's happening at SMIU</h1><p class="lead">Browse upcoming events, join a society and register in minutes.</p>
+<a href="events.html" class="btn btn-warning btn-lg">Browse Events</a></div></div></section>
+<section class="py-5" id="featured-events"><div class="container"><h2 class="section-title">Featured events</h2>
+<div id="featured" class="carousel slide" data-bs-ride="carousel"><div class="carousel-indicators"><button type="button" data-bs-target="#featured" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button><button type="button" data-bs-target="#featured" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#featured" data-bs-slide-to="2" aria-label="Slide 3"></button></div><div class="carousel-inner rounded-4"><div class="carousel-item active"><img src="images/events/event-1.svg" class="d-block w-100 slide-img" alt="Banner for Annual Tech Fest"><div class="carousel-caption"><h3>Annual Tech Fest</h3><p>15 Dec 2026 - Main Auditorium</p><a class="btn btn-warning btn-sm" href="event-details.html?id=1">View Details</a></div></div><div class="carousel-item"><img src="images/events/event-2.svg" class="d-block w-100 slide-img" alt="Banner for Hackathon 24"><div class="carousel-caption"><h3>Hackathon 24</h3><p>20 Dec 2026 - Computer Lab Block B</p><a class="btn btn-warning btn-sm" href="event-details.html?id=2">View Details</a></div></div><div class="carousel-item"><img src="images/events/event-3.svg" class="d-block w-100 slide-img" alt="Banner for Inter-Department Cricket Cup"><div class="carousel-caption"><h3>Inter-Department Cricket Cup</h3><p>05 Jan 2027 - University Ground</p><a class="btn btn-warning btn-sm" href="event-details.html?id=3">View Details</a></div></div></div>
+<button class="carousel-control-prev" type="button" data-bs-target="#featured" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Previous</span></button>
+<button class="carousel-control-next" type="button" data-bs-target="#featured" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Next</span></button></div></div></section>
+<section class="py-5 bg-light" id="upcoming"><div class="container"><h2 class="section-title">Upcoming events</h2>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="upcomingGrid"></div>
+<div class="text-center mt-4"><a href="events.html" class="btn btn-primary">See all events</a></div></div></section>
+<section class="py-5" id="why-join"><div class="container"><h2 class="section-title">Why join our events</h2><div class="row g-4"><div class="col-md-4"><article class="feature-box h-100"><i class="bi bi-people-fill feature-icon"></i><h3 class="h5">Meet your people</h3><p>Find students who share your interests across departments.</p></article></div><div class="col-md-4"><article class="feature-box h-100"><i class="bi bi-award-fill feature-icon"></i><h3 class="h5">Build your CV</h3><p>Earn certificates and real experience beyond the classroom.</p></article></div><div class="col-md-4"><article class="feature-box h-100"><i class="bi bi-lightning-charge-fill feature-icon"></i><h3 class="h5">Learn by doing</h3><p>Workshops, hackathons and talks led by practitioners.</p></article></div></div></div></section>
+<section class="py-5 stats-band" id="statistics"><div class="container"><div class="row g-4 text-center justify-content-center"><div class="col-6 col-md-4"><div class="stat"><i class="bi bi-calendar-check"></i><span class="stat-num">10+</span><span>Total events</span></div></div><div class="col-6 col-md-4"><div class="stat"><i class="bi bi-diagram-3"></i><span class="stat-num">8</span><span>Active societies</span></div></div><div class="col-6 col-md-4"><div class="stat"><i class="bi bi-mortarboard"></i><span class="stat-num">1,200+</span><span>Student participants</span></div></div></div></div></section>
+</main>
+<footer class="site-footer"><div class="container"><div class="row g-4">
+<div class="col-md-5"><h2 class="h5">SMIU Events Portal</h2><p>Discover events, join societies and register in one place. Run by the Student Affairs Office.</p></div>
+<div class="col-6 col-md-3"><h2 class="h5">Explore</h2><ul class="list-unstyled">
+<li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li><li><a href="societies.html">Societies</a></li><li><a href="register.html">Register</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div class="col-6 col-md-4"><h2 class="h5">Contact</h2><p class="mb-1"><i class="bi bi-geo-alt"></i> SMIU, Aiwan-e-Tijarat Road, Karachi</p>
+<p class="mb-1"><i class="bi bi-envelope"></i> studentaffairs@example.edu.pk</p><p class="mb-0"><i class="bi bi-telephone"></i> +92 21 0000 0000 (sample)</p></div></div>
+<hr><p class="text-center small mb-0">&copy; 2026 SMIU Events Portal. Student project.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
