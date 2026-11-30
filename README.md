@@ -32,3 +32,16 @@ Describe branches, pull requests and reviews here.
 - Files affected: css/style.css
 - How we resolved it:
 - What we learned:
+
+## Events Page (Laiba Noor)
+
+- **Roll Number:** YOUR_ROLL_NUMBER
+- **GitHub Username:** laibanoor101
+- **Responsibility:** Events page (events.html, events.js) and shared CSS styling
+
+### Features
+- 10 event cards in responsive grid (1 column mobile, 2 tablet, 4 desktop)
+- Search events by title using JavaScript
+- Filter events by category
+- "No events found" message
+- Striped and hoverable event schedule table
